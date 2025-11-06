@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Recetario | Inicio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="uno.png">
+
+</head>
+<body>
+    <header>
+        <h1>🍽️ Mi Recetario</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="detalles.html">Recetas</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Descubre recetas deliciosas y crea tu lista de compras fácilmente</h2>
+        <button onclick="window.location.href='detalles.html'">Ver Recetas</button>
+    </section>
+
+    <section class="contenedor" id="lista">
+        <h2>🛒 Mi Lista de Compras</h2>
+        <ul id="lista-compras"></ul>
+        <button class="btn-limpiar" onclick="limpiarLista()">Limpiar lista</button>
+    </section>
+
+    <footer>
+        <p>© 2025 Mi Recetario | Diseñado con amor para todos los amantes de la cocina</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

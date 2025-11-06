@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetas | Mi Recetario</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="uno.png">
+</head>
+<body>
+    <header>
+        <h1>🍽️ Mi Recetario</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="detalles.html" class="activo">Recetas</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="contenedor">
+        <h2>Recetas Destacadas</h2>
+        <div class="grid-recetas">
+            <div class="tarjeta">
+                <img src="fredo.jpg" alt="Pasta">
+                <h3>Pasta Alfredo</h3>
+                <p>Cremosa, con ajo y queso parmesano. Ideal para la cena.</p>
+                <button onclick="agregarALista('Pasta Alfredo')">Agregar a lista</button>
+            </div>
+
+            <div class="tarjeta">
+                <img src="cesar.jpg" alt="Ensalada">
+                <h3>Ensalada César</h3>
+                <p>Clásica y saludable con pollo, crutones y aderezo césar.</p>
+                <button onclick="agregarALista('Ensalada César')">Agregar a lista</button>
+            </div>
+
+            <div class="tarjeta">
+                <img src="pan.jpeg" alt="Panqueques">
+                <h3>Panqueques</h3>
+                <p>Perfectos para el desayuno, con miel o fruta.</p>
+                <button onclick="agregarALista('Panqueques')">Agregar a lista</button>
+            </div>
+
+            <div class="tarjeta">
+                <img src="pizza.jpeg" alt="Pizza">
+                <h3>Pizza Casera</h3>
+                <p>Con salsa de tomate, queso y tus ingredientes favoritos.</p>
+                <button onclick="agregarALista('Pizza Casera')">Agregar a lista</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Mi Recetario | Hecho con amor y sabor </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

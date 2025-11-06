@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Mi Recetario</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="uno.png">
+</head>
+<body>
+    <header>
+        <h1>🍽️ Mi Recetario</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="detalles.html">Recetas</a>
+            <a href="contacto.html" class="activo">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="contenedor contacto">
+        <h2>📩 Contáctanos</h2>
+        <form onsubmit="enviarMensaje(event)">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" required>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" rows="4" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Mi Recetario | Escríbenos y comparte tus ideas</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
